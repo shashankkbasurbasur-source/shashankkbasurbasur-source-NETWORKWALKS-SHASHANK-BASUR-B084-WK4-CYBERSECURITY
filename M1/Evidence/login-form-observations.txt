@@ -1,0 +1,6 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Mediroza CMS 1.4.2">
+        <form method="POST" action="login.php">
+        <input type="text" id="username" name="username" autocomplete="off">
+        <input type="password" id="password" name="password" autocomplete="off">
+          <input type="checkbox" onclick="var p=document.getElementById('password');p.type=this.checked?'text':'password'"> Show password
