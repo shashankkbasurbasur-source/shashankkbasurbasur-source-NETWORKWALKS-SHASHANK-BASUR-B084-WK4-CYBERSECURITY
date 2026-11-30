@@ -1,0 +1,65 @@
+NETWORKWALKS CYBERSECURITY INTERNSHIP
+WEEK 4 – MEDIROZA GENERAL HOSPITAL
+MODULE 3 – METADATA AND DATABASE ANALYSIS
+
+STEP 1: PDF METADATA ANALYSIS
+Tool: ExifTool
+
+PDF Author: j.malik
+Creator: Mediroza CMS 1.4.2
+Comment: DB backup moved to /old before site migration, do not delete.
+
+STEP 2: ROBOTS.TXT ANALYSIS
+
+The robots.txt file contains the following restricted paths:
+/patient/
+/staff/
+/old/
+
+The /old/ reference matches the directory mentioned in
+the PDF metadata comment.
+
+STEP 3: SYNTHETIC DATABASE BACKUP
+
+The instructor-provided synthetic SQL backup contains:
+- Database: mediroza_hr
+- Table 1: staff
+- Table 2: shareholders
+
+STEP 4: DATABASE TABLE ANALYSIS
+
+Staff table:
+Name / role	Job title	Department	Monthly salary
+Not specified	Chief Pathologist	Diagnostics Lab	R130k–R140k
+Not specified	Chief Financial Officer	Finance	R150k–R160k
+Not specified	Medical Director	Management	R160k–R170k
+Jameel Malik	IT Systems Administrator	IT	R55k–R60k
+
+Shareholders table:
+Shareholder name	Share percentage	Share class
+Shareholder A (individual)	18.00%	Ordinary
+Corporate Holding Entity	15.00%	Ordinary
+
+STEP 5: CORRELATION OF FINDINGS
+
+The PDF metadata identifies the author as j.malik.
+The synthetic staff table contains a matching record
+for Jameel Malik, whose listed designation is
+IT Systems Administrator.
+
+The metadata comment refers to the database backup
+being moved to the /old directory.
+
+These findings connect the PDF metadata, robots.txt
+and synthetic staff database into an investigation trail.
+
+The matching information supports a correlation but
+does not independently prove who moved the backup.
+
+EVIDENCE SCREENSHOTS
+
+1. PDF metadata
+2. robots.txt output
+3. Staff table
+4. Shareholders table
+5. Staff correlation
